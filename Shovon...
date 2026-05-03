@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shovon Trading</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0a0f1c;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: black;
+}
+
+nav h1 { color: cyan; }
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 { font-size: 40px; color: cyan; }
+
+.btn {
+    padding: 12px 25px;
+    background: cyan;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* Section */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #111;
+    margin: 10px;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* Form */
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Shovon</h1>
+    <div>
+        <a href="#">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to My Trading World 📈</h2>
+    <p>Learn • Trade • Earn</p>
+    <button class="btn" onclick="alert('Welcome Bro! 🚀')">Join Now</button>
+</section>
+
+<section id="services" class="section">
+    <h2>My Services</h2>
+    <div class="cards">
+        <div class="card">Trading Signals</div>
+        <div class="card">Strategy Guide</div>
+        <div class="card">Mentorship</div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea placeholder="Your Message"></textarea><br>
+    <button class="btn" onclick="sendMsg()">Send</button>
+</section>
+
+<footer>
+    <p>© 2026 Shovon Trading</p>
+</footer>
+
+<script>
+function sendMsg() {
+    alert("Message Sent Successfully ✅ (Demo)");
+}
+</script>
+
+</body>
+</html>
